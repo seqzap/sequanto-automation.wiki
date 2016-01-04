@@ -1,0 +1,20 @@
+#summary Sidebar for the UI branch type.
+
+ * [BranchTypesUi Introduction]
+ * [BranchTypesUiRoot UI Root]
+ * [BranchTypesUiWindow Window class]
+ * [BranchTypesUiScreen Screen node]
+ * [BranchTypesUiMouse Mouse node]
+ * [BranchTypesUiCommonBase CommonBase] base class for all windows and widgets
+ * Widgets, all sub-classes of [BranchTypesUiWidget Widget]
+    * [BranchTypesUiButton Button]
+    * [BranchTypesUiCheckBox CheckBox]
+    * [BranchTypesUiComboBox ComboBox]
+    * [BranchTypesUiLabel Label]
+    * [BranchTypesUiList List]
+    * [BranchTypesUiMenuItem MenuItem]
+    * [BranchTypesUiRadioButton RadioButton]
+    * [BranchTypesUiSlider Slider]
+    * [BranchTypesUiTable Table]
+    * [BranchTypesUiTabs Tabs]
+    * [BranchTypesUiTextBox TextBox]

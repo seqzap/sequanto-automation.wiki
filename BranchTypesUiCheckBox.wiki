@@ -1,0 +1,16 @@
+#summary CheckBox
+#labels Branch-Type-Class
+#sidebar BranchTypesUiSidebar
+
+= Introduction =
+
+CheckBox
+
+= Base =
+
+[BranchTypesUiWidget Widget]
+
+= Properties =
+
+|| text || string || Text on the check box. ||
+|| checked || boolean || Whether the checkbox is checked or not. ||

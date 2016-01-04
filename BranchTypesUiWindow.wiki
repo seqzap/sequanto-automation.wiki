@@ -1,0 +1,17 @@
+#summary Window
+#labels Branch-Type-Class
+#sidebar BranchTypesUiSidebar
+
+= Introduction =
+
+A window on the screen.
+
+= Base =
+
+[BranchTypesUiCommonBase CommonBase]
+
+= Properties =
+
+|| screenX || integer || Position of X component the widgets top-left corner on the window. ||
+|| screenY || integer || Position of Y component the widgets top-left corner on the window. ||
+|| backgroundColor (optional, default = "") || string || Name of the color used as background color. ||
